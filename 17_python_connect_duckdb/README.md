@@ -11,7 +11,7 @@
 Start with creating a uv virtual environment using
 
 ```bash
-uv init
+uv init --no-package --python 3.14
 ```
 
 Then run
