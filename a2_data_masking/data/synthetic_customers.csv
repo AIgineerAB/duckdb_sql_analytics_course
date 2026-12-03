@@ -1,0 +1,6 @@
+customer_id,full_name,date_of_birth,place_of_birth,email_address,telephone_number,mailing_address,city,state,zip_code,country,drivers_license_number,bank_account_number,employer_name,job_title
+1001,Zelda Fernwick,1985-04-12,Mossbridge,zelda.fernwick@example.test,000-555-0101,12 Imaginary Lane,Mossbridge,Northern Fakeshire,00001,Examplestan,DL-FAKE-000001,ACCT-00000001,Acme Placeholder Co.,Widget Analyst
+1002,Orville Quimby,1972-09-23,Pebblewick,orville.quimby@example.test,000-555-0102,99 Nowhere Road,Pebblewick,Southern Fakeshire,00002,Examplestan,DL-FAKE-000002,ACCT-00000002,Foobar Industries,Gadget Inspector
+1003,Marnie Thistledown,1990-01-07,Lake Placeholder,marnie.thistledown@example.test,000-555-0103,7 Sample Court,Lake Placeholder,East Dummyland,00003,Testovia,DL-FAKE-000003,ACCT-00000003,Sample & Sons Ltd.,Sprocket Engineer
+1004,Bartholomew Nibbs,1968-12-30,Foobarton,bartholomew.nibbs@example.test,000-555-0104,340 Test Boulevard,Foobarton,West Dummyland,00004,Testovia,DL-FAKE-000004,ACCT-00000004,Dummy Dynamics,Cog Coordinator
+1005,Cressida Wobblesby,1998-06-18,Quillshire,cressida.wobblesby@example.test,000-555-0105,55 Make-Believe Way,Quillshire,Central Fakeshire,00005,Examplestan,DL-FAKE-000005,ACCT-00000005,Testco Unlimited,Gizmo Manager
