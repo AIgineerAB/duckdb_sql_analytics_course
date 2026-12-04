@@ -7,6 +7,7 @@ requires-python = ">=3.11"
 dependencies = [
     "dlt>=1.18.2",
     "duckdb>=1.4.1",
+    "faker>=40.69.0",
     "ipykernel>=7.1.0",
     "marimo[sql]>=0.17.2",
     "matplotlib>=3.10.7",
